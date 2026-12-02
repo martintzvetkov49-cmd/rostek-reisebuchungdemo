@@ -1,0 +1,4 @@
+/config.php
+/data/
+/public/uploads/*
+!/public/uploads/.htaccess

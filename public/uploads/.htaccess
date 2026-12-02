@@ -1,0 +1,5 @@
+# Nur Bilder ausliefern, keine Skripte
+<FilesMatch "\.(php|phtml|phar|html?|js)$">
+  Require all denied
+</FilesMatch>
+php_flag engine off
